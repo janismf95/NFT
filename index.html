@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Denis Filaferro - Art & NFT Collage</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background-color: #050505;
+            color: #fff;
+            overflow-x: hidden;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .header {
+            text-align: center;
+            padding: 40px 0 10px 0;
+            width: 100%;
+            background: #050505;
+            position: relative;
+            z-index: 2000;
+        }
+
+        h1 {
+            color: #d4af37;
+            text-transform: uppercase;
+            letter-spacing: 10px;
+            font-size: 2.5rem;
+            margin-bottom: 5px;
+            font-weight: 300;
+        }
+
+        .subtitle {
+            color: #888;
+            letter-spacing: 4px;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+
+        .collage-container {
+            position: relative;
+            width: 100%;
+            max-width: 1200px;
+            height: 95vh; 
+            margin: 120px auto 0 auto;
+        }
+
+        .art-item {
+            position: absolute;
+            background: #111;
+            padding: 12px;
+            border: 1px solid #222;
+            box-shadow: 10px 15px 40px rgba(0,0,0,0.9);
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            z-index: 10;
+            text-align: center;
+        }
+
+        .art-item img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #333;
+            margin-bottom: 15px;
+        }
+
+        /* STILE PULSANTE NFT */
+        .nft-button {
+            display: inline-block;
+            padding: 8px 20px;
+            border: 1px solid #d4af37;
+            color: #d4af37;
+            text-decoration: none;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: all 0.3s;
+            margin-top: 5px;
+        }
+
+        .nft-button:hover {
+            background-color: #d4af37;
+            color: #000;
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.5);
+        }
+
+        .art-item:hover {
+            transform: scale(1.05) rotate(0deg) !important;
+            z-index: 1500;
+            border-color: #d4af37;
+        }
+
+        /* POSIZIONI DEI QUADRI */
+        .item-1 { width: 320px; top: 0; left: 5%; transform: rotate(-5deg); }
+        .item-2 { width: 300px; top: 40px; right: 5%; transform: rotate(6deg); }
+        .item-3 { width: 350px; bottom: 50px; left: 10%; transform: rotate(3deg); }
+        .item-4 { width: 380px; bottom: 80px; right: 10%; transform: rotate(-4deg); }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 1.6rem; letter-spacing: 5px; }
+            .collage-container {
+                height: auto;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 50px;
+                margin-top: 50px;
+            }
+            .art-item {
+                position: static;
+                width: 90% !important;
+                transform: rotate(0deg) !important;
+                margin: 0 auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>DENIS FILAFERRO</h1>
+        <div class="subtitle">Art Collection</div>
+    </div>
+
+    <div class="collage-container">
+        
+        <div class="art-item item-1">
+            <img src="https://i.ibb.co/mC52CkJB/Whats-App-Image-2026-03-24-at-20-18-27-1.jpg" alt="Opera 1">
+            <a href="https://opensea.io/item/ethereum/0x98260f383cbd027e07599bde02c97f82c671d9d7/1" target="_blank" class="nft-button">Buy NFT</a>
+        </div>
+
+        <div class="art-item item-2">
+            <img src="https://i.ibb.co/3mVF2D7c/Whats-App-Image-2026-03-24-at-20-18-26-12.jpg" alt="Opera 2">
+            <a href="https://opensea.io/item/ethereum/0x98260f383cbd027e07599bde02c97f82c671d9d7/3" target="_blank" class="nft-button">Buy NFT</a>
+        </div>
+
+        <div class="art-item item-3">
+            <img src="https://i.ibb.co/Y7rqm04g/Whats-App-Image-2026-03-24-at-20-18-26-14.jpg" alt="Opera 3">
+            <a href="https://opensea.io/item/ethereum/0x98260f383cbd027e07599bde02c97f82c671d9d7/2" target="_blank" class="nft-button">Buy NFT</a>
+            
+        </div>
+
+        <div class="art-item item-4">
+            <img src="https://i.ibb.co/nN4q6GM0/Whats-App-Image-2026-03-24-at-20-18-27.jpg" alt="Opera 4">
+            <a href="https://opensea.io/item/ethereum/0x98260f383cbd027e07599bde02c97f82c671d9d7/4" target="_blank" class="nft-button">Buy NFT</a>
+        </div>
+
+    </div>
+
+</body>
+</html>
